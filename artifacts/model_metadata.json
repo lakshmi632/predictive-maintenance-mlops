@@ -1,0 +1,14 @@
+{
+  "features": [
+    "Air temperature",
+    "Process temperature",
+    "Rotational speed",
+    "Torque",
+    "Tool wear",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "threshold": 0.868155837059021,
+  "model_name": "XGBoost_Weighted"
+}
