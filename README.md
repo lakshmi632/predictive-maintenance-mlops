@@ -30,39 +30,22 @@ Production-Ready Deployment: Decoupled FastAPI backend and Streamlit frontend co
 ## Project Structure
 
     predictive-maintenance-mlops/
-   
-    ├── app/
-    
-    │   ├── __init__.py
-    
-    │   ├── main.py              # FastAPI endpoints (/predict, /explain, /drift-status)
-    
-    │   ├── schemas.py           # Pydantic v2 telemetry validation schemas
-    
+    ├── app/    
+    │   ├── __init__.py    
+    │   ├── main.py              # FastAPI endpoints (/predict, /explain, /drift-status)    
+    │   ├── schemas.py           # Pydantic v2 telemetry validation schemas   
     │   └── drift_monitor.py     # Evidently AI drift evaluation logic
-    
     ├── artifacts/
-    
     │   ├── xgb_maintenance_model.json
-    
     │   ├── model_metadata.json
-    
     │   └── reference_data.parquet
-    
     ├── dashboard/
-    
     │   └── streamlit_app.py     # Interactive diagnostics, SHAP charts & drift UI
-    
     ├── notebooks/
-    
     │   └── Predictive_Maintenance_System.ipynb
-    
     ├── train.py                 # Reproducible model training & artifact export script
-    
     ├── requirements.txt
-    
     ├── Dockerfile
-    
     └── docker-compose.yml
 ## Application Preview
 
