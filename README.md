@@ -59,26 +59,26 @@ Production-Ready Deployment: Decoupled FastAPI backend and Streamlit frontend co
 ### Option 1: Local Virtual Environment
 Bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)lakshmi632/predictive-maintenance-mlops.git
-cd predictive-maintenance-mlops
+    git clone [https://github.com/](https://github.com/)lakshmi632/predictive-maintenance-mlops.git
+    cd predictive-maintenance-mlops
 
 # 2. Create and activate a virtual environment
-python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
+    python -m venv .venv
+    # Windows: .venv\Scripts\Activate.ps1
+    # macOS/Linux: source .venv/bin/activate
 
 # 3. Install dependencies
-pip install -r requirements.txt
+    pip install -r requirements.txt
 
 # 4. (Optional) Retrain model and regenerate artifacts
-python train.py
+    python train.py
 
 # 5. Start FastAPI backend (Terminal 1)
-uvicorn app.main:app --reload --port 8000
+    uvicorn app.main:app --reload --port 8000
 
 # 6. Start Streamlit dashboard (Terminal 2)
-streamlit run dashboard/streamlit_app.py --server.port 8501
-Open http://127.0.0.1:8501 for the dashboard or http://127.0.0.1:8000/docs for the Swagger API documentation.
+    streamlit run dashboard/streamlit_app.py --server.port 8501
+    Open http://127.0.0.1:8501 for the dashboard or http://127.0.0.1:8000/docs for the Swagger API documentation.
 
 ### Option 2: Docker Compose
 Bash
