@@ -6,16 +6,22 @@ An end-to-end machine learning and MLOps pipeline that predicts industrial CNC m
 ## System Architecture
 
 
-UCI AI4I 2020 Dataset ──▶ Training Pipeline (train.py)
+    UCI AI4I 2020 Dataset ──▶ Training Pipeline (train.py)
                               ├── XGBoost Classifier (Cost-Sensitive)
+                              
                               ├── Precision-Recall Threshold Tuning
+                              
                               └── Exports: model.json, metadata.json, reference_data.parquet
                                         │
                                         ▼
-Streamlit UI (Port 8501) ◀──▶ FastAPI Service (Port 8000)
-  ├── Live Diagnostics          ├── POST /predict (Pydantic validation + CSV logging)
-  ├── SHAP Feature Impact       ├── POST /explain (TreeExplainer attributions)
-  └── Drift Simulator           └── GET  /drift-status & /drift-report (Evidently AI)
+                                        
+    Streamlit UI (Port 8501) ◀──▶ FastAPI Service (Port 8000)
+     
+      ├── Live Diagnostics          ├── POST /predict (Pydantic validation + CSV logging)
+     
+      ├── SHAP Feature Impact       ├── POST /explain (TreeExplainer attributions)
+      
+      └── Drift Simulator           └── GET  /drift-status & /drift-report (Evidently AI)
 
 ## Key Features
 Imbalanced Classification & Threshold Optimization: Addresses the 96.6% vs. 3.4% class skew using cost-sensitive gradient boosting (scale_pos_weight) and Precision-Recall curve threshold tuning rather than optimizing for misleading raw accuracy.
@@ -28,24 +34,41 @@ Production-Ready Deployment: Decoupled FastAPI backend and Streamlit frontend co
 
 ## Project Structure
 
-predictive-maintenance-mlops/
-├── app/
-│   ├── __init__.py
-│   ├── main.py              # FastAPI endpoints (/predict, /explain, /drift-status)
-│   ├── schemas.py           # Pydantic v2 telemetry validation schemas
-│   └── drift_monitor.py     # Evidently AI drift evaluation logic
-├── artifacts/
-│   ├── xgb_maintenance_model.json
-│   ├── model_metadata.json
-│   └── reference_data.parquet
-├── dashboard/
-│   └── streamlit_app.py     # Interactive diagnostics, SHAP charts & drift UI
-├── notebooks/
-│   └── Predictive_Maintenance_System.ipynb
-├── train.py                 # Reproducible model training & artifact export script
-├── requirements.txt
-├── Dockerfile
-└── docker-compose.yml
+    predictive-maintenance-mlops/
+   
+    ├── app/
+    
+    │   ├── __init__.py
+    
+    │   ├── main.py              # FastAPI endpoints (/predict, /explain, /drift-status)
+    
+    │   ├── schemas.py           # Pydantic v2 telemetry validation schemas
+    
+    │   └── drift_monitor.py     # Evidently AI drift evaluation logic
+    
+    ├── artifacts/
+    
+    │   ├── xgb_maintenance_model.json
+    
+    │   ├── model_metadata.json
+    
+    │   └── reference_data.parquet
+    
+    ├── dashboard/
+    
+    │   └── streamlit_app.py     # Interactive diagnostics, SHAP charts & drift UI
+    
+    ├── notebooks/
+    
+    │   └── Predictive_Maintenance_System.ipynb
+    
+    ├── train.py                 # Reproducible model training & artifact export script
+    
+    ├── requirements.txt
+    
+    ├── Dockerfile
+    
+    └── docker-compose.yml
 ## Application Preview
 
 ### Real-Time Failure Diagnostics & SHAP Root-Cause Analysis
@@ -55,7 +78,7 @@ predictive-maintenance-mlops/
 ![Evidently AI Data Drift Monitor](assets/drift_report.png)
 
 ## Quickstart
-Option 1: Local Virtual Environment
+### Option 1: Local Virtual Environment
 Bash
 # 1. Clone the repository
 git clone [https://github.com/](https://github.com/)lakshmi632/predictive-maintenance-mlops.git
@@ -79,7 +102,7 @@ uvicorn app.main:app --reload --port 8000
 streamlit run dashboard/streamlit_app.py --server.port 8501
 Open http://127.0.0.1:8501 for the dashboard or http://127.0.0.1:8000/docs for the Swagger API documentation.
 
-Option 2: Docker Compose
+### Option 2: Docker Compose
 Bash
     docker compose up --build
 
