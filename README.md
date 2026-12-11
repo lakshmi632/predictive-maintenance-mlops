@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # FactoryGuard AI: Predictive Maintenance & Drift Monitoring System
 
 An end-to-end machine learning and MLOps pipeline that predicts industrial CNC milling machine failures on severely imbalanced telemetry data (~3.39% failure rate), provides real-time **SHAP** root-cause explanations, and monitors incoming production sensor data for covariate shift using **Evidently AI**.
@@ -8,19 +8,14 @@ An end-to-end machine learning and MLOps pipeline that predicts industrial CNC m
 
     UCI AI4I 2020 Dataset ──▶ Training Pipeline (train.py)
                               ├── XGBoost Classifier (Cost-Sensitive)
-                              
-                              ├── Precision-Recall Threshold Tuning
-                              
+                              ├── Precision-Recall Threshold Tuning  
                               └── Exports: model.json, metadata.json, reference_data.parquet
                                         │
                                         ▼
                                         
     Streamlit UI (Port 8501) ◀──▶ FastAPI Service (Port 8000)
-     
-      ├── Live Diagnostics          ├── POST /predict (Pydantic validation + CSV logging)
-     
-      ├── SHAP Feature Impact       ├── POST /explain (TreeExplainer attributions)
-      
+      ├── Live Diagnostics          ├── POST /predict (Pydantic validation + CSV logging)     
+      ├── SHAP Feature Impact       ├── POST /explain (TreeExplainer attributions)    
       └── Drift Simulator           └── GET  /drift-status & /drift-report (Evidently AI)
 
 ## Key Features
@@ -110,6 +105,3 @@ Dataset Attribution & Disclaimer
 Dataset: AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository (licensed under CC BY 4.0).
 
 Note: Because the AI4I 2020 dataset consists of synthetic industrial telemetry, model metrics reflect benchmark performance on simulated operating conditions rather than validated live factory deployment.
-=======
-# predictive-maintenance-mlops
->>>>>>> origin/main
