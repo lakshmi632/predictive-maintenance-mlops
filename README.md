@@ -82,6 +82,7 @@ Open http://127.0.0.1:8501 for the dashboard or http://127.0.0.1:8000/docs for t
 
 ### Option 2: Docker Compose
 Bash
+    
     docker compose up --build
 
 Dataset Attribution & Disclaimer
