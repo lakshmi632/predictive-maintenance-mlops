@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FactoryGuard AI: Predictive Maintenance & Drift Monitoring System
 
 An end-to-end machine learning and MLOps pipeline that predicts industrial CNC milling machine failures on severely imbalanced telemetry data (~3.39% failure rate), provides real-time **SHAP** root-cause explanations, and monitors incoming production sensor data for covariate shift using **Evidently AI**.
@@ -45,12 +46,19 @@ predictive-maintenance-mlops/
 ├── requirements.txt
 ├── Dockerfile
 └── docker-compose.yml
+## Application Preview
+
+### Real-Time Failure Diagnostics & SHAP Root-Cause Analysis
+![Machine Health Diagnostics & SHAP Chart](assets/diagnostics_shap.png)
+
+### Automated Sensor Data Drift Detection (Evidently AI)
+![Evidently AI Data Drift Monitor](assets/drift_report.png)
 
 ## Quickstart
 Option 1: Local Virtual Environment
 Bash
 # 1. Clone the repository
-git clone https://github.com/lakshmi632/predictive-maintenance-mlops.git
+git clone [https://github.com/](https://github.com/)lakshmi632/predictive-maintenance-mlops.git
 cd predictive-maintenance-mlops
 
 # 2. Create and activate a virtual environment
@@ -79,3 +87,6 @@ Dataset Attribution & Disclaimer
 Dataset: AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository (licensed under CC BY 4.0).
 
 Note: Because the AI4I 2020 dataset consists of synthetic industrial telemetry, model metrics reflect benchmark performance on simulated operating conditions rather than validated live factory deployment.
+=======
+# predictive-maintenance-mlops
+>>>>>>> origin/main
