@@ -50,7 +50,7 @@ predictive-maintenance-mlops/
 Option 1: Local Virtual Environment
 Bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/predictive-maintenance-mlops.git
+git clone https://github.com/lakshmi632/predictive-maintenance-mlops.git
 cd predictive-maintenance-mlops
 
 # 2. Create and activate a virtual environment
