@@ -89,3 +89,33 @@ Dataset Attribution & Disclaimer
 Dataset: AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository (licensed under CC BY 4.0).
 
 Note: Because the AI4I 2020 dataset consists of synthetic industrial telemetry, model metrics reflect benchmark performance on simulated operating conditions rather than validated live factory deployment.
+
+## Group Members
+
+**1. Lakshmi Priya P V**
+
+**2. Malavika**
+
+**3. Shreya Sudheer U**
+
+Computer Science and Engineering
+
+APJ Abdul Kalam Technological University (KTU)
+
+MES College of Engineering
+
+**Areas of Interest:**
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Python Development
+- Natural Language Processing
+
+**Connect With Me**
+
+- LinkedIn: https://www.linkedin.com/in/lakshmi-priya-p-v-a37423360/
+- GitHub: https://github.com/lakshmi632
+
+---
+
